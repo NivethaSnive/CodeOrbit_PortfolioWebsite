@@ -165,20 +165,6 @@ nav ul li a:hover::after{
     box-shadow:0 15px 30px rgba(124,58,237,.45);
 }
 
-/* Contact Button */
-.buttons a:last-child button{
-    background:#1E293B;
-    color:#F8FAFC;
-    border:2px solid #3B82F6;
-    box-shadow:0 8px 20px rgba(37,99,235,.15);
-}
-
-.buttons a:last-child button:hover{
-    background:linear-gradient(135deg,#3B82F6,#8B5CF6);
-    border-color:transparent;
-    transform:translateY(-5px) scale(1.05);
-    box-shadow:0 15px 30px rgba(124,58,237,.35);
-}
 
 /* Social Icons */
 .social-icons{
